@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Weather Changer</title>
+</head>
+<body>
+    <img src="./sun.png" alt="Sunny image" id="img" height="400">
+
+    <br><br>
+    <!--  single button -->
+    <button type="button" onclick="sunny()">Sunny</button>
+    <button type="button" onclick="rainy()">Rainy</button>
+    <button type="button" onclick="snowy()">Snowy</button>
+
+<script>
+        const imgEle = document.getElementById("img");
+
+        function rainy(){
+            imgEle.src = "./rain.png"
+        }
+        function snowy(){
+            imgEle.src = "./snow.png"
+        }
+        function sunny(){
+            imgEle.src = "./sun.png"
+        }
+    </script>
+    
+</body>
+</html>
